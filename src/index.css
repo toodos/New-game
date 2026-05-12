@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gameBg: #0f172a;
+  --font-fredoka: "Fredoka", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply text-slate-100 font-fredoka overflow-hidden select-none touch-none;
+    background-image: url('/assets/bg_image.png');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
