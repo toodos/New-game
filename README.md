@@ -1,16 +1,45 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:16a34a,100:7c3aed&height=220&section=header&text=MONSTER%20MATCH&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=match%20the%20monsters.%20beat%20the%20board.&descAlignY=60" alt="Monster Match" />
 
-Currently, two official plugins are available:
+**Monster Match. A match game with monsters, built with React, Vite and Tailwind. Press start.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎮 What is this?
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+A browser match game where the tiles are monsters and the board fights back.
+Simple to start, hard to put down. That is the whole design document.
+
+## ✨ Highlights
+
+- 👾 **Monster tiles** with a playful, colourful board
+- ⚛️ **React components** for game state and board logic
+- 🎨 **Tailwind CSS** styling, responsive on desktop and mobile
+- ⚡ **Vite** for instant dev server and fast builds
+
+## ▶️ Play locally
+
+```bash
+git clone https://github.com/oakawol/New-game.git
+cd New-game
+npm install
+npm run dev
+```
+
+Then open the local URL Vite prints and press start.
+
+---
+
+<div align="center">
+
+Built by **[Oakawol](https://github.com/oakawol)** 🌙
+
+</div>
